@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bucket Storage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="login" class="login-wrap">
+  <form id="loginForm" class="login-panel">
+    <p class="eyebrow">INSTITUSI PENDIDIKAN</p>
+    <h1>Bucket Storage</h1>
+    <p class="login-copy">Masuk untuk mengelola dokumen akademik.</p>
+    <label for="username">Username</label>
+    <input id="username" name="username" autocomplete="username" required>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required>
+    <p id="loginError" class="login-error" role="alert"></p>
+    <button class="pri wide" type="submit">Masuk</button>
+  </form>
+</section>
+  <div id="app" class="app-shell" hidden>
+<aside>
+  <h1>Bucket Storage</h1>
+  <button id="newB" class="pri wide">Buat bucket</button>
+  <nav id="list"></nav>
+  <p id="total"></p>
+</aside>
+<main>
+  <header>
+    <h2 id="title"></h2>
+    <div class="bar">
+      <span id="identity" class="identity"></span>
+      <input id="q" placeholder="Cari nama..." aria-label="Cari nama file">
+      <button id="newF">Folder baru</button>
+      <button id="up" class="pri">Unggah file</button>
+      <button id="delB" class="dng">Hapus bucket</button>
+      <button id="logout" aria-label="Keluar">Keluar</button>
+    </div>
+  </header>
+  <div id="drop"></div>
+  <div id="view"></div>
+  <input type="file" id="file" multiple hidden accept=".pdf,.docx,.xlsx,.jpg,.jpeg">
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
